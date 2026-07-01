@@ -1,0 +1,87 @@
+{
+    "metadata": {
+        "defaultName": "Решётка наружная PDZM",
+        "description": "Решётка наружная PDZM (противодождевые жалюзи)",
+        "version": "1.0.0",
+        "author": "Эпов Алексей"
+    },
+    "styleParameters": [
+        {
+            "name": "General",
+            "text": "Общие",
+            "params": [
+
+                {
+                    "name": "PurposeSystem",
+                    "text": "Назначение системы",
+                    "type": "UserEnum",
+                    "default": "Supply",
+                    "items": [
+                        {
+                            "key": "Supply",
+                            "text": "Приточная"
+                        },
+                        {
+                            "key": "Exhaust",
+                            "text": "Вытяжная"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Dimensions",
+            "text": "Размеры",
+            "params": [
+                {
+                    "name": "ConnectorType",
+                    "text": "Тип соединения",
+                    "type": "CoreEnum",
+                    "coreEnumType": "DuctConnectorType",
+                    "default": "DriveSlip"
+                },
+                {
+                    "name": "Width",
+                    "text": "Ширина",
+                    "type": "Length",
+                    "default": "200",
+                    "min": "200",
+                    "max": "5000"
+                },
+                {
+                    "name": "Height",
+                    "text": "Высота",
+                    "type": "Length",
+                    "default": "200",
+                    "min": "200",
+                    "max": "5000"
+                },
+                {
+                    "name": "NumberLamellas",
+                    "text": "Количество лямелей",
+                    "type": "Integer",
+                    "default": "5",
+                    "min": "3",
+                    "max": "30"
+                }
+            ]
+        }
+    ],
+    "ports": [
+        {
+            "name": "Port1",
+            "text": "Порт1",
+            "flowDirection": "InletAndOutlet",
+            "systemCategories": [
+                "Ventilation",
+                "Exhaust",
+                "Pressurization",
+                "SmokeExhaust",
+                "Vacuum",
+                "OtherDuctSystem"
+            ]
+        }
+        
+    ]
+}
+
